@@ -1,5 +1,6 @@
-import Aluno from "../model/Aluno.js";
+import Aluno from "../model/aluno.js";
 import type { Request, Response } from "express";
+import type { AlunoDTO } from "../interface/AlunoDTO.js";
 
 class AlunoController extends Aluno {
   /**

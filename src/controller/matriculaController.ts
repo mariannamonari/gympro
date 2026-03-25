@@ -1,5 +1,6 @@
-import Matricula from "../model/Matricula.js";
+import Matricula from "../model/matricula.js";
 import type { Request, Response } from "express";
+import type { MatriculaDTO } from "../interface/MatriculaDTO.js";
 
 class MatriculaController extends Matricula {
 
